@@ -1,0 +1,118 @@
+# E-Book Store – Full Project Specification
+
+# 📘 Overview
+
+A modern, automated platform for selling e-books with instant delivery through secure download links. The system aims to generate passive income and provide a smooth customer experience.
+
+### 🎯 Main Objectives
+
+- Instant delivery of purchased e-books
+- Automated sales system
+- High-quality product pages
+- Integrated blog system to generate traffic
+
+---
+
+### ✅ Functional Objectives
+
+- Users must create an account to purchase
+- Guests may browse but cannot buy
+- Users access a personal library containing purchased e-books
+- Advanced search for books and authors
+- Filters by author, theme, and price
+- Users can re-download purchased books, limited to 5 downloads per book
+
+### 🛠️ Technical Objectives
+
+- No required programming language or database, developer's choice
+- Platform must be fast, secure, and scalable
+- E-books are stored locally on the server
+- Download links must be secure and signed
+
+---
+
+### ⭐ Key Features
+
+### 📚 Catalogue and Products
+
+- Category system enabled
+- Digital products only: e-books (PDF)
+- Product page includes:
+    - Title
+    - Full description
+    - Author
+    - Theme
+    - Related blog posts
+    - Customer reviews
+
+### 💳 Payment and Delivery
+
+- Payments supported: PayPal and Stripe
+- No guest checkout
+- After purchase:
+    - User must accept a no-return policy
+    - User receives secure download links, not email attachments
+    - Download link limited to 5 downloads
+    - Links authenticated and protected
+    - time expiration requested 1 year
+
+### 👥 Accounts and Roles
+
+### Admin
+
+Scope: full access to every part of the platform
+
+Responsibilities:
+
+- Manage products: add, update, delete e-books, prices, and categories
+- Manage blog articles
+- Manage users
+- Manage payments: view transactions
+- Handle customer support via chat system
+- View support requests
+- Check download issues
+- Process refunds
+- Add new admins: create sub-admins with the same permissions
+- Monitor sales and analytics
+
+### Customer
+
+Permissions and actions:
+
+- Create an account
+- Purchase e-books
+- Access a personal library
+- Re-download purchased files, max 5
+- Contact support via chat
+- Edit profile and password
+
+### 💬 Support System
+
+- Uses external chat integration
+- Chosen solution: [Tawk.to](http://Tawk.to)
+- Support can:
+    - Talk directly with customers
+    - Check download issues
+    - Issue refunds if needed
+
+### ✉️ Email System
+
+- Order confirmation email
+- Link to access library if needed
+- Mandatory acceptance of no-return policy before any download
+
+---
+
+### 🔒 File Storage and Security
+
+- E-books stored locally in server storage
+- Download links generated via secure signed URLs
+- Each purchase has a download counter, max 5
+- If a user cannot download due to technical issues:
+    - Support investigates
+    - Support may generate a new download link or refund
+
+### ℹ️ Additional Clarifications
+
+- PDF files can be stored locally
+- the corruncy suported is dollar
